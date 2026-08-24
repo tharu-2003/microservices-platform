@@ -1,0 +1,9 @@
+[submodule "aura-config-server"]
+	path = aura-config-server
+	url = https://github.com/tharu-2003/aura-config-server.git
+[submodule "aura-service-registry"]
+	path = aura-service-registry
+	url = https://github.com/tharu-2003/aura-service-registry.git
+[submodule "aura-api-gateway"]
+	path = aura-api-gateway
+	url = https://github.com/tharu-2003/aura-api-gateway.git
